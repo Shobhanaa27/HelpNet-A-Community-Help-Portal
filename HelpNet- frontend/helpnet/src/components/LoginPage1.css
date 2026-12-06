@@ -1,0 +1,110 @@
+/* Center the entire login page vertically and horizontally */
+.login-page {
+    display: flex;
+    align-items: center;           /* Vertically center the content */
+    justify-content: center;        /* Horizontally center the content */
+    height: 100vh;                  /* Full viewport height for vertical centering */
+    background-color: #f0f2f5;      /* Light gray background for a clean look */
+    font-family: Arial, sans-serif; /* Set a standard font for readability */
+}
+
+/* Style the header for better visual hierarchy */
+.login-page h2 {
+    font-size: 1.8rem;              /* Slightly larger font size */
+    color: #333;                    /* Dark gray color for contrast */
+    text-align: center;             /* Center the heading */
+    margin-bottom: 20px;            /* Space below the heading */
+}
+
+/* Style the form container */
+.login-form {
+    display: flex;
+    flex-direction: column;         /* Stack form elements vertically */
+    width: 300px;                   /* Set a consistent width */
+    padding: 20px;                  /* Add padding around the form */
+    background-color: #ffffff;      /* White background for a card-like appearance */
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* Soft shadow for depth */
+    border-radius: 8px;             /* Rounded corners */
+}
+
+/* Style the input fields */
+.login-form input {
+    margin-bottom: 15px;            /* Space between input fields */
+    padding: 10px;                  /* Add padding inside inputs for better readability */
+    border: 1px solid #ccc;         /* Light gray border */
+    border-radius: 5px;             /* Slightly rounded corners */
+    font-size: 1rem;                /* Standard font size */
+}
+
+/* Change input styling on focus to highlight active fields */
+.login-form input:focus {
+    outline: none;                  /* Remove default outline */
+    border-color: #007bff;          /* Blue border to match branding */
+    box-shadow: 0 0 5px rgba(0, 123, 255, 0.2); /* Soft shadow for focus */
+}
+
+/* Style the main button in the form */
+.login-form button {
+    padding: 10px;                  /* Add padding for clickable area */
+    font-size: 1rem;                /* Standard font size */
+    color: #ffffff;                 /* White text color */
+    background-color: #007bff;      /* Primary blue background */
+    border: none;                   /* Remove default border */
+    border-radius: 5px;             /* Slightly rounded corners */
+    cursor: pointer;                /* Pointer cursor to indicate action */
+    transition: background-color 0.3s; /* Smooth color transition on hover */
+}
+
+/* Change button color on hover */
+.login-form button:hover {
+    background-color: #0056b3;      /* Darker blue for hover effect */
+}
+
+/* Style message text for displaying errors or success messages */
+.message {
+    color: #dc3545;                 /* Red color for error messages */
+    font-size: 0.9rem;              /* Slightly smaller font */
+    text-align: center;             /* Center the message */
+    margin: 10px 0;                 /* Space above and below the message */
+}
+
+/* Style the link to toggle between login and registration */
+.login-page p {
+    font-size: 0.9rem;              /* Smaller font size */
+    color: #007bff;                 /* Blue text color for link-like effect */
+    cursor: pointer;                /* Pointer cursor to indicate clickability */
+    text-align: center;             /* Center the text */
+}
+
+/* Add underline on hover for better visual feedback */
+.login-page p:hover {
+    text-decoration: underline;     /* Underline text on hover */
+}
+
+/* Style the options section after a successful login */
+.options {
+    text-align: center;             /* Center the options content */
+}
+
+/* Change heading color in options section to match branding */
+.options h2 {
+    color: #007bff;                 /* Primary blue for consistency */
+}
+
+/* Style buttons for post and view requests options */
+.options button {
+    padding: 10px 15px;             /* Padding for comfortable click area */
+    font-size: 1rem;                /* Standard font size */
+    color: #ffffff;                 /* White text color */
+    background-color: #28a745;      /* Green background for success indication */
+    border: none;                   /* Remove default border */
+    border-radius: 5px;             /* Rounded corners for consistency */
+    cursor: pointer;                /* Pointer cursor to indicate button */
+    margin: 5px;                    /* Space between buttons */
+    transition: background-color 0.3s; /* Smooth background transition on hover */
+}
+
+/* Change button color in options section on hover */
+.options button:hover {
+    background-color: #218838;      /* Darker green for hover effect */
+}

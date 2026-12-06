@@ -1,0 +1,93 @@
+/* HelpRequestForm.css */
+
+/* Container styling */
+.help-request-form {
+    max-width: 600px;
+    margin: 150 auto;
+    padding: 20px;
+    border-radius: 8px;
+    background-color: #f9f9f9;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    font-family: Arial, sans-serif;
+}
+
+.help-request-form h2 {
+    text-align: center;
+    color: #333;
+    margin-bottom: 20px;
+}
+
+/* Input fields */
+.help-request-form input[type="text"],
+.help-request-form select,
+.help-request-form textarea {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 16px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.help-request-form input[type="text"]:focus,
+.help-request-form select:focus,
+.help-request-form textarea:focus {
+    border-color: #4CAF50;
+    outline: none;
+}
+
+/* Textarea styling */
+.help-request-form textarea {
+    resize: vertical;
+    min-height: 100px;
+}
+
+/* Dropdown styling */
+.help-request-form select {
+    background-color: #fff;
+    color: #555;
+}
+
+/* Submit button */
+.help-request-form button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    font-size: 16px;
+    font-weight: bold;
+    color: #fff;
+    background-color: #4CAF50;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.help-request-form button[type="submit"]:hover {
+    background-color: #45a049;
+}
+
+/* Message styling */
+.message {
+    margin-top: 16px;
+    color: #4CAF50;
+    font-size: 16px;
+    text-align: center;
+}
+
+/* Responsive adjustments */
+@media (max-width: 600px) {
+    .help-request-form {
+        padding: 10px;
+    }
+
+    .help-request-form h2 {
+        font-size: 24px;
+    }
+
+    .help-request-form input[type="text"],
+    .help-request-form select,
+    .help-request-form textarea,
+    .help-request-form button[type="submit"] {
+        font-size: 14px;
+    }
+}

@@ -1,0 +1,44 @@
+/* Styles for the introductory page */
+.intro-page {
+    
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    padding: 20px;
+    background-color: #f7f9fc;      /* Soft background color */
+    font-family: Arial, sans-serif;
+    text-align: center;
+}
+
+.intro-page h1 {
+    font-size: 2.5rem;              /* Large heading font size */
+    color: #007bff;                 /* Primary color for branding */
+    margin-bottom: 20px;
+}
+
+.intro-page p {
+    font-size: 1.2rem;              /* Readable font size for text */
+    color: #333;                    /* Dark text for readability */
+    margin: 10px 0;
+    max-width: 600px;               /* Limit width for better readability */
+    line-height: 1.6;
+}
+
+.get-started-button {
+    margin-top: 30px;
+    padding: 12px 24px;             /* Button padding for larger click area */
+    font-size: 1.2rem;              /* Slightly larger font for emphasis */
+    color: #ffffff;                 /* White text for contrast */
+    background-color: #080808;      /* Green background for call to action */
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+/* Button hover effect */
+.get-started-button:hover {
+    background-color: #070707;      /* Darker green on hover */
+}

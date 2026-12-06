@@ -1,0 +1,82 @@
+.help-request-form {
+    max-width: 400px;
+    margin: 160px auto; /* Increased top margin to push the form down */
+    padding: 30px; /* Increased padding for more space */
+    border: 1px solid #ddd;
+    border-radius: 10px; /* More pronounced rounded corners */
+    background-color: #ffffff; /* White background for contrast */
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1); /* Added shadow for depth */
+}
+
+.help-request-form h2 {
+    text-align: center;
+    color: #333; /* Darker text for better readability */
+    margin-bottom: 1.5rem; /* Space below heading */
+    font-size: 2rem; /* Increased font size */
+    text-transform: uppercase; /* Uppercase for emphasis */
+}
+
+.help-request-form form {
+    display: flex;
+    flex-direction: column;
+}
+
+.help-request-form input,
+.help-request-form textarea {
+    margin: 10px 0;
+    padding: 12px; /* Increased padding for better touch targets */
+    border: 1px solid #ccc;
+    border-radius: 5px; /* Slightly increased border radius */
+    transition: border-color 0.3s, box-shadow 0.3s; /* Transition for focus effect */
+}
+
+.help-request-form input:focus,
+.help-request-form textarea:focus {
+    border-color: #4CAF50; /* Green border on focus */
+    box-shadow: 0 0 5px rgba(76, 175, 80, 0.5); /* Subtle green shadow on focus */
+    outline: none; /* Remove default outline */
+}
+
+.help-request-form button {
+    padding: 12px; /* Increased padding for buttons */
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    border-radius: 5px; /* Slightly increased border radius */
+    cursor: pointer;
+    font-size: 1rem; /* Font size for button */
+    font-weight: bold; /* Bold text for button */
+    transition: background-color 0.3s, transform 0.3s; /* Transition for hover effect */
+}
+
+.help-request-form button:hover {
+    background-color: #45a049;
+    transform: translateY(-2px); /* Lift effect on hover */
+}
+
+.message {
+    color: red;
+    text-align: center;
+    margin-top: 10px;
+    font-size: 0.9em; /* Slightly smaller font size */
+}
+
+/* Responsive Design */
+@media (max-width: 480px) {
+    .help-request-form {
+        width: 90%; /* More width on smaller screens */
+    }
+
+    .help-request-form h2 {
+        font-size: 1.8rem; /* Decreased font size for smaller screens */
+    }
+
+    .help-request-form button {
+        font-size: 0.9rem; /* Slightly smaller button text on mobile */
+    }
+
+    .help-request-form input,
+    .help-request-form textarea {
+        padding: 10px; /* Adjust padding for smaller screens */
+    }
+}
